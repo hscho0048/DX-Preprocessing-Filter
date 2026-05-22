@@ -1,0 +1,13 @@
+{
+  "input": {
+    "texts": [
+      "\uc774 \uc81c\ud488\uc740 \uc0dd\uac01\ubcf4\ub2e4 \uad1c\ucc2e\uc558\uc2b5\ub2c8\ub2e4.",
+      "\uc9c0\uae08 \uad6c\ub9e4\ud558\uba74 \ubb34\ub8cc \ucfe0\ud3f0\uc744 \ub4dc\ub9bd\ub2c8\ub2e4.",
+      "\uc194\uc9c1\ud788 \uc81c\uacf5\ubc1b\uc740 \uc0c1\ud488\uc774\uc9c0\ub9cc \uc0ac\uc6a9\ud574\ubcf4\ub2c8 \ud3b8\ud588\uc5b4\uc694."
+    ],
+    "models": ["sentiment_whitepeak", "spam_youtube", "zero_shot_ad"],
+    "batch_size": 4,
+    "include_raw": true
+  }
+}
+
